@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #6a11cb, #8ec5fc);
+    font-family: Arial, sans-serif;
+  }
+
+  .card {
+    background: #eee;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  h3 {
+    letter-spacing: 2px;
+    color: #666;
+  }
+
+  #count {
+    font-size: 80px;
+    color: #00a86b;
+    margin: 20px 0;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+
+  button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ddd;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #ccc;
+  }
+
+  .reset {
+    width: 100%;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="card">
+  <h3>TALLY COUNTER</h3>
+
+  <div id="count">0</div>
+
+  <div class="buttons">
+    <button onclick="decrease()">- Minus</button>
+    <button onclick="increase()">+ Plus</button>
+  </div>
+
+  <button class="reset" onclick="reset()">Reset Counter</button>
+</div>
+
+<script>
+  let count = 0;
+
+  function increase() {
+    count++;
+    document.getElementById("count").innerText = count;
+  }
+
+  function decrease() {
+    count--;
+    document.getElementById("count").innerText = count;
+  }
+
+  function reset() {
+    count = 0;
+    document.getElementById("count").innerText = count;
+  }
+</script>
+</body>
+</html>
